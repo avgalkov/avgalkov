@@ -3,8 +3,6 @@
 ### Now :
 Data-analyst | 4lapy.ru
 
-
-
 ![sql](https://github.com/avgalkov/avgalkov/blob/main/assets/sql.png)&nbsp;&nbsp;&nbsp;
 ![python](https://github.com/avgalkov/avgalkov/blob/main/assets/python.png)&nbsp;&nbsp;&nbsp;
 ![superset](https://github.com/avgalkov/avgalkov/blob/main/assets/superset.png)&nbsp;&nbsp;&nbsp;
@@ -17,16 +15,8 @@ Data-analyst | 4lapy.ru
 ![git](https://github.com/avgalkov/avgalkov/blob/main/assets/git.png)&nbsp;&nbsp;&nbsp;
 ![powershell](https://github.com/avgalkov/avgalkov/blob/main/assets/powershell.png)
 
-______________________
-### *Follow me*:
+_____________________
 
 [![](https://img.shields.io/badge/Telegram-<COLOR>?style=social&logo=telegram)](https://t.me/alexglkv)&nbsp;&nbsp;&nbsp;
-[![vk](https://img.shields.io/badge/Vkontakte-<COLOR>?style=social&logo=vk)](https://vk.com/galkov91)&nbsp;&nbsp;&nbsp;
-[![](https://img.shields.io/badge/Facebook-<COLOR>?style=social&logo=facebook)](https://www.facebook.com/)&nbsp;&nbsp;&nbsp;
 [![](https://img.shields.io/badge/Stepik-<COLOR>?style=social&logo=appveyor)](https://stepik.org/users/537725888)&nbsp;&nbsp;&nbsp;
-[![](https://img.shields.io/badge/Kaggle-<COLOR>?style=social&logo=kaggle)](https://www.kaggle.com/aleksandergalkov)&nbsp;&nbsp;&nbsp;
 
-<br />
-
-
-![Profile views](https://gpvc.arturio.dev/avgalkov)
